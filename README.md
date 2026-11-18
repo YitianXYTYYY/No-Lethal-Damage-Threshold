@@ -1,8 +1,8 @@
 # No-Lethal-Damage-Threshold
 
-Updated to game version 1.7 and harmony 3.0.
+Updated to game version 1.7 and Harmony 3.0.
 
-Original: 
+Original:
 Did you know pawns can only have a total of 150 damage across all body parts before the pawn dies for no reason? This mod fixes that by telling ShouldBeDeadFromLethalDamageThreshold to go **** itself!
 
 Should be compatible with all mods and is save compatible!
